@@ -48,24 +48,16 @@ The survey mixes multiple-choice questions (Yes / No / Maybe, age group, regiona
 | File | Description |
 |---|---|
 | `7348_Sahar_Mirzabaki_ResearchProject23011185_...pdf` | Full research report (9 pages) with charts, topics and clusters |
-| `source code Sahar Mirzabaki.zip` | Source code and data (contents below) |
-
-Contents of the zip (`sourceCode/`):
-
-| File | Description |
-|---|---|
 | `main.py` | Descriptive statistics and charts |
 | `preprocessing.py` | NLTK text-cleaning function shared by the other scripts |
 | `data.py` | Cleaning, word cloud and LDA topic modelling |
 | `k_mean.py` | TF-IDF + K-means clustering with silhouette-based choice of *k* |
-| `ScouseHumour.csv` | Raw survey data |
+| `ScouseHumour.csv` | Survey data (location column removed for privacy) |
 | `preprocessed_dataset.csv` | Cleaned survey data (produced by `data.py`) |
 
 ## Running it
 
 ```bash
-unzip "source code Sahar Mirzabaki.zip"
-cd sourceCode
 pip install pandas matplotlib scikit-learn nltk wordcloud
 python main.py       # descriptive statistics and charts
 python data.py       # preprocessing, word cloud, LDA topics
